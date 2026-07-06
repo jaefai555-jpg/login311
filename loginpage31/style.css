@@ -1,0 +1,67 @@
+body { display: flex; justify-content: center; align-items: center; height: 100vh; background: #f0f2f5; font-family: sans-serif; }
+.login-container, .welcome-container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: 0.5s; }
+input { display: block; width: 100%; margin: 10px 0; padding: 10px; box-sizing: border-box; }
+button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; border-radius: 5px; }
+button:hover { background: #0056b3; }
+/* ใช้ฟอนต์ Google Fonts เพื่อความน่ารัก */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    /* พื้นหลังไล่เฉดสีพาสเทล */
+    background: linear-gradient(135deg, #ffc3a0 0%, #ffafbd 100%);
+    font-family: 'Kanit', sans-serif;
+}
+
+.login-container, .welcome-container {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+    /* เพิ่ม Transition ให้ดูนุ่มนวล */
+    transition: all 0.4s ease;
+}
+
+h2 { color: #ff758c; margin-bottom: 20px; }
+
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 2px solid #ffe4e6;
+    border-radius: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus { border-color: #ff758c; }
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff758c;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: transform 0.2s, background 0.3s;
+}
+
+/* ใส่ Animation ตอนเมาส์วาง */
+button:hover {
+    background: #ff4d6d;
+    transform: scale(1.05);
+}
+
+/* ส่วนแสดงผลชื่อ */
+.welcome-container h1 { color: #ff758c; }
+#studentInfo { font-size: 1.2rem; color: #555; }
